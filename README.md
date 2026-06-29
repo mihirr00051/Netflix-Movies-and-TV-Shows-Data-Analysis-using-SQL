@@ -1,7 +1,7 @@
 <img width="5270" height="3453" alt="shre" src="https://github.com/user-attachments/assets/a3e3b0d9-5d7d-43da-a46b-5e7418147e0c" />
 -Netflix Headquarters, Los Angeles — Sunset Boulevard
 
-<h1 align="center">👨🏻‍💻Netflix-Movies-and-TV-Shows-SQL Analysis</h1>
+<h1 align="center">🎬 NetflixAI-InsightEngine </h1>
 <p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   
